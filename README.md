@@ -15,14 +15,13 @@
 
 Full-stack developer with a **Bachelor of Information Technology from Universiti Tun Hussein Onn Malaysia (UTHM)**. I build **full-stack Laravel platforms** like [ANA](https://laravel-service-demo.onrender.com/), a service-booking and project-management app with role-based dashboards and a mobile API, as well as **PHP and JavaScript apps that turn large Excel workbooks into dashboards** and **offline-first mobile apps in Flutter**. I work across the whole stack: database design, back-end logic, data cleaning and the UI people click on.
 
-<table>
-  <tr>
-    <td align="center" width="25%"><h2>5</h2><sub>shipped projects</sub></td>
-    <td align="center" width="25%"><h2>128 MB</h2><sub>largest workbook processed</sub></td>
-    <td align="center" width="25%"><h2>3</h2><sub>user roles with separate access</sub></td>
-    <td align="center" width="25%"><h2>2</h2><sub>platforms: web and mobile</sub></td>
-  </tr>
-</table>
+| | |
+| --- | --- |
+| 🎯 **Looking for** | Full-stack, Laravel or PHP developer roles, web or mobile |
+| 🧰 **Main stack** | Laravel · Livewire · PHP · JavaScript · Tailwind CSS · MySQL / PostgreSQL · Flutter |
+| 🏆 **Best work** | [ANA](https://laravel-service-demo.onrender.com/): a live service-booking platform with customer, staff and admin dashboards ([demo logins below](#-featured-ana-service-booking-and-project-management)) |
+| 🎓 **Education** | Bachelor of Information Technology, UTHM |
+| 📬 **Contact** | [Email](mailto:arjun.supramaniam14@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arjun-supramaniam-self) · [Portfolio](https://arjun-portfolio.gt.tc/) |
 
 ## 🧩 Core competencies
 
