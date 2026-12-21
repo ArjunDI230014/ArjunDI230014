@@ -4,6 +4,7 @@
   <img src="https://img.shields.io/badge/status-open%20to%20opportunities-22c55e?style=for-the-badge&labelColor=0b1220" alt="Open to opportunities" />
   <img src="https://img.shields.io/badge/role-full--stack%20developer-38bdf8?style=for-the-badge&labelColor=0b1220" alt="Full-stack developer" />
   <a href="https://www.linkedin.com/in/arjun-supramaniam-self"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1220" alt="LinkedIn" /></a>
+  <a href="https://arjun-portfolio.gt.tc/"><img src="https://img.shields.io/badge/Portfolio-Visit-a78bfa?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b1220" alt="Portfolio" /></a>
   <a href="mailto:arjun.supramaniam14@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1220" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=ArjunDI230014&style=for-the-badge&color=22c55e&label=profile%20views" alt="Profile views" />
 </p>
@@ -12,11 +13,11 @@
 
 ## 📄 Profile
 
-Full-stack developer with a **Bachelor of Information Technology from Universiti Tun Hussein Onn Malaysia (UTHM)**. I build **PHP and JavaScript web apps that turn large Excel workbooks into role-based dashboards**, and **offline-first mobile apps in Flutter**. I work across the whole stack: database design, back-end logic, data cleaning and the UI people click on.
+Full-stack developer with a **Bachelor of Information Technology from Universiti Tun Hussein Onn Malaysia (UTHM)**. I build **full-stack Laravel platforms** like [ANA](https://laravel-service-demo.onrender.com/), a service-booking and project-management app with role-based dashboards and a mobile API, as well as **PHP and JavaScript apps that turn large Excel workbooks into dashboards** and **offline-first mobile apps in Flutter**. I work across the whole stack: database design, back-end logic, data cleaning and the UI people click on.
 
 <table>
   <tr>
-    <td align="center" width="25%"><h2>4</h2><sub>shipped projects</sub></td>
+    <td align="center" width="25%"><h2>5</h2><sub>shipped projects</sub></td>
     <td align="center" width="25%"><h2>128 MB</h2><sub>largest workbook processed</sub></td>
     <td align="center" width="25%"><h2>3</h2><sub>user roles with separate access</sub></td>
     <td align="center" width="25%"><h2>2</h2><sub>platforms: web and mobile</sub></td>
@@ -29,7 +30,7 @@ Full-stack developer with a **Bachelor of Information Technology from Universiti
   <tr>
     <td width="33%" valign="top">
       <b>🌐 Web development</b><br />
-      <sub>PHP, Laravel, CodeIgniter 4, Livewire, Filament, JavaScript, HTML, CSS, Apache</sub>
+      <sub>PHP, Laravel 13, Livewire 4, Blade, Tailwind CSS 4, Vite, CodeIgniter 4, Filament, JavaScript, Apache</sub>
     </td>
     <td width="33%" valign="top">
       <b>📊 Data and reporting</b><br />
@@ -43,11 +44,11 @@ Full-stack developer with a **Bachelor of Information Technology from Universiti
   <tr>
     <td width="33%" valign="top">
       <b>🗄️ Databases</b><br />
-      <sub>MySQL, SQLite, schema design for imported data</sub>
+      <sub>MySQL, PostgreSQL (Neon), SQLite, schema design</sub>
     </td>
     <td width="33%" valign="top">
-      <b>🔐 Access control</b><br />
-      <sub>Role-based permissions (admin, editor, viewer), admin panels</sub>
+      <b>🔐 Auth and APIs</b><br />
+      <sub>Laravel Fortify, Sanctum mobile API, role-based dashboards and permissions, admin panels</sub>
     </td>
     <td width="33%" valign="top">
       <b>🛠️ Tooling</b><br />
@@ -57,6 +58,34 @@ Full-stack developer with a **Bachelor of Information Technology from Universiti
 </table>
 
 ## 💼 Projects
+
+### 🏆 Featured: [ANA, service booking and project management](https://laravel-service-demo.onrender.com/)
+`Laravel 13` `Livewire 4` `Blade` `Tailwind CSS 4` `Vite` `MySQL` `PostgreSQL (Neon)` `Fortify` `Sanctum`
+
+<a href="https://laravel-service-demo.onrender.com/"><img src="https://img.shields.io/badge/Live%20demo-Open%20ANA-22c55e?style=for-the-badge&logo=render&logoColor=white&labelColor=0b1220" alt="Open the ANA live demo" /></a>
+
+A platform that connects **customers, service professionals and operations teams** in one place.
+
+- **Service discovery and booking** with scheduling, and **matching customers to the right professional**.
+- **Project quotes and milestones**, so larger jobs can be priced, approved and tracked step by step.
+- **Messaging and reviews** between customers and professionals.
+- **Role-based dashboards** for customers, staff and admins, with authentication built on **Laravel Fortify**.
+- A **Sanctum-secured API** that lets a mobile app use the same platform.
+- Works with **MySQL or Neon PostgreSQL**, and is deployed live on Render.
+
+<details>
+<summary><b>🔑 Try it with a demo account</b></summary>
+<br />
+
+| Role | Email | Password |
+| --- | --- | --- |
+| Customer | `Customer@email.com` | `customer123` |
+| Staff | `Staff@email.com` | `staff1234` |
+| Admin | `admin@email.com` | `admin1234` |
+
+<sub>Hosted on Render's free tier, so the first load can take up to a minute while the server wakes up. The source code is private and available on request.</sub>
+</details>
+
 
 ### ⭐ [Customer Satisfaction Analytics](https://github.com/ArjunDI230014/smt_analysis)
 `PHP` `CodeIgniter 4` `MySQL` `JavaScript`
@@ -108,12 +137,16 @@ Universiti Tun Hussein Onn Malaysia (UTHM)
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
   <img src="https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
   <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel" />
@@ -136,8 +169,9 @@ I'm **open to full-stack, web and mobile developer roles**. If you're hiring, or
 <p>
   <a href="https://www.linkedin.com/in/arjun-supramaniam-self"><img src="https://img.shields.io/badge/LinkedIn-arjun--supramaniam--self-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: arjun-supramaniam-self" /></a>
   <a href="mailto:arjun.supramaniam14@gmail.com"><img src="https://img.shields.io/badge/Email-arjun.supramaniam14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: arjun.supramaniam14@gmail.com" /></a>
+  <a href="https://arjun-portfolio.gt.tc/"><img src="https://img.shields.io/badge/Portfolio-arjun--portfolio.gt.tc-a78bfa?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: arjun-portfolio.gt.tc" /></a>
 </p>
 
-📧 **arjun.supramaniam14@gmail.com** · 💼 [linkedin.com/in/arjun-supramaniam-self](https://www.linkedin.com/in/arjun-supramaniam-self)
+📧 **arjun.supramaniam14@gmail.com** · 💼 [linkedin.com/in/arjun-supramaniam-self](https://www.linkedin.com/in/arjun-supramaniam-self) · 🌐 [arjun-portfolio.gt.tc](https://arjun-portfolio.gt.tc/)
 
 <p align="center"><sub>Excel in, dashboards out. 📈</sub></p>
