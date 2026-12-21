@@ -1,57 +1,33 @@
-<img src="assets/header.svg" width="100%" alt="Arjun Supramaniam: Excel in, dashboards out. An animated spreadsheet turns into a chart." />
-
-# Hi, I'm Arjun 👋
-
-I build web apps that turn messy Excel workbooks into dashboards people can use. Outside of that, I'm building a budgeting app in Flutter.
-
-I have a Bachelor of Information Technology from Universiti Tun Hussein Onn Malaysia (UTHM). Most of my work is in PHP and JavaScript, from the database to the dark mode toggle.
-
-## What I'm working on
-
-### [Attendance dashboard](https://github.com/ArjunDI230014/attendance-php)
-
-Upload an attendance workbook and get leave, absence and late-arrival trends, with a profile for each staff member. Admins, editors and viewers each get their own level of access. It runs on plain PHP and JavaScript, with no packages to install.
-
-`PHP` `JavaScript` `Apache`
-
-### [Customer satisfaction analytics](https://github.com/ArjunDI230014/smt_analysis)
-
-Daily, weekly and monthly CSAT and DSAT reports, built from survey workbooks of up to 128 MB. It removes duplicate responses, rejects conflicting ones, and shows agents the reasons and comments behind their scores.
-
-It began as [a small prototype in plain PHP](https://github.com/ArjunDI230014/CSAT_SMT). I then built the full version on CodeIgniter.
-
-`PHP` `CodeIgniter 4` `MySQL` `JavaScript`
-
-### [Finance Manager](https://github.com/ArjunDI230014/finance_app)
-
-A personal money tracker in ringgit. It handles income and expenses, monthly and category budgets, repeating transactions and receipt photos. Everything is stored on the device, and you can back it up as CSV.
-
-`Flutter` `Dart` `SQLite`
-
-<p>
-  <img src="https://raw.githubusercontent.com/ArjunDI230014/finance_app/main/screenshots/Screenshot%202026-11-01%20163526.png" width="24%" alt="Finance Manager home screen with total balance and weekly spending" />
-  <img src="https://raw.githubusercontent.com/ArjunDI230014/finance_app/main/screenshots/Screenshot%202026-11-01%20163531.png" width="24%" alt="Statistics screen showing spending by category" />
-  <img src="https://raw.githubusercontent.com/ArjunDI230014/finance_app/main/screenshots/Screenshot%202026-11-01%20163542.png" width="24%" alt="Budget screen with monthly and category limits" />
-  <img src="https://raw.githubusercontent.com/ArjunDI230014/finance_app/main/screenshots/Screenshot%202026-11-01%20163552.png" width="24%" alt="Settings screen with dark mode and CSV backup" />
-</p>
-
-### [Travel blog](https://github.com/ArjunDI230014/travelblog)
-
-An earlier project: a site for destinations and travel posts, with an admin panel for managing the content.
-
-`Laravel` `Livewire` `Filament`
-
-## Tools I use
-
-<img src="assets/languages.svg" width="100%" alt="PHP 54.8%, JavaScript 21.4%, Blade 9.0%, Dart 7.5%, CSS 7.3%" />
-
-| | |
-| --- | --- |
-| **Web** | PHP, JavaScript, Laravel, CodeIgniter, HTML, CSS |
-| **Mobile** | Flutter, Dart |
-| **Data** | MySQL, SQLite, a lot of Excel |
-| **Running it** | Apache, Laragon, XAMPP, PowerShell |
-
-## Say hello
-
-If you're working on something similar, or you've spotted a bug in one of my projects, open an issue on the repo. I'm happy to collaborate.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-labelledby="t">
+  <title id="t">Languages across my repositories: PHP 54.8%, JavaScript 21.4%, Blade 9.0%, Dart 7.5%, CSS 7.3%</title>
+  <defs>
+    <clipPath id="track"><rect x="40" y="24" width="1120" height="14" rx="7"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+    .name{fill:#1f2328;font-weight:600}
+    .pct{fill:#656d76}
+    .trk{fill:#d0d7de}
+    @media (prefers-color-scheme:dark){.name{fill:#e6edf3}.pct{fill:#8d96a0}.trk{fill:#30363d}}
+    .seg{transform-box:view-box;transform-origin:40px 0;animation:fill 1.4s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @media (prefers-reduced-motion:reduce){.seg{animation:none}}
+  </style>
+  <rect class="trk" x="40" y="24" width="1120" height="14" rx="7"/>
+  <g clip-path="url(#track)">
+    <g class="seg">
+      <rect x="40" y="24" width="613.8" height="14" fill="#4F5D95"/>
+      <rect x="655.8" y="24" width="237.7" height="14" fill="#f1e05a"/>
+      <rect x="895.5" y="24" width="98.8" height="14" fill="#f7523f"/>
+      <rect x="996.3" y="24" width="82" height="14" fill="#00B4AB"/>
+      <rect x="1080.3" y="24" width="79.7" height="14" fill="#563d7c"/>
+    </g>
+  </g>
+  <g class="sans" font-size="16">
+    <circle cx="48" cy="80" r="7" fill="#4F5D95"/><text x="64" y="86"><tspan class="name">PHP</tspan><tspan class="pct" dx="8">54.8%</tspan></text>
+    <circle cx="272" cy="80" r="7" fill="#f1e05a"/><text x="288" y="86"><tspan class="name">JavaScript</tspan><tspan class="pct" dx="8">21.4%</tspan></text>
+    <circle cx="496" cy="80" r="7" fill="#f7523f"/><text x="512" y="86"><tspan class="name">Blade</tspan><tspan class="pct" dx="8">9.0%</tspan></text>
+    <circle cx="720" cy="80" r="7" fill="#00B4AB"/><text x="736" y="86"><tspan class="name">Dart</tspan><tspan class="pct" dx="8">7.5%</tspan></text>
+    <circle cx="944" cy="80" r="7" fill="#563d7c"/><text x="960" y="86"><tspan class="name">CSS</tspan><tspan class="pct" dx="8">7.3%</tspan></text>
+  </g>
+</svg>
