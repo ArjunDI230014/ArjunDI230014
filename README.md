@@ -3,6 +3,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/status-open%20to%20opportunities-22c55e?style=for-the-badge&labelColor=0b1220" alt="Open to opportunities" />
   <img src="https://img.shields.io/badge/role-full--stack%20developer-38bdf8?style=for-the-badge&labelColor=0b1220" alt="Full-stack developer" />
+  <a href="https://www.linkedin.com/in/arjun-supramaniam-self"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1220" alt="LinkedIn" /></a>
+  <a href="mailto:arjun.supramaniam14@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1220" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=ArjunDI230014&style=for-the-badge&color=22c55e&label=profile%20views" alt="Profile views" />
 </p>
 
@@ -129,6 +131,13 @@ Universiti Tun Hussein Onn Malaysia (UTHM)
 
 ## 🤝 Let's work together
 
-I'm **open to full-stack, web and mobile developer roles**. If you're hiring, or want a dashboard built from your spreadsheets, get in touch through my GitHub profile or open an issue on any of my repos.
+I'm **open to full-stack, web and mobile developer roles**. If you're hiring, or want a dashboard built from your spreadsheets, I'd love to hear from you.
+
+<p>
+  <a href="https://www.linkedin.com/in/arjun-supramaniam-self"><img src="https://img.shields.io/badge/LinkedIn-arjun--supramaniam--self-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: arjun-supramaniam-self" /></a>
+  <a href="mailto:arjun.supramaniam14@gmail.com"><img src="https://img.shields.io/badge/Email-arjun.supramaniam14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: arjun.supramaniam14@gmail.com" /></a>
+</p>
+
+📧 **arjun.supramaniam14@gmail.com** · 💼 [linkedin.com/in/arjun-supramaniam-self](https://www.linkedin.com/in/arjun-supramaniam-self)
 
 <p align="center"><sub>Excel in, dashboards out. 📈</sub></p>
