@@ -1,162 +1,57 @@
-<div align="center">
+<img src="assets/header.svg" width="100%" alt="Arjun Supramaniam: Excel in, dashboards out. An animated spreadsheet turns into a chart." />
 
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=arjundi230014"><img src="https://www.gitskins.com/api/readme-reference/hero?username=arjundi230014&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="Arjun Supramaniam profile banner" /></a>
+# Hi, I'm Arjun 👋
 
-<br/>
+I build web apps that turn messy Excel workbooks into dashboards people can use. Outside of that, I'm building a budgeting app in Flutter.
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Frontend%20or%20full-stack%20engineer;Bachelor%20of%20Information%20Technology%20graduate%20from%E2%80%A6;Building%20with%20PHP%20%C2%B7%20JavaScript%20%C2%B7%20Blade;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
+I have a Bachelor of Information Technology from Universiti Tun Hussein Onn Malaysia (UTHM). Most of my work is in PHP and JavaScript, from the database to the dark mode toggle.
 
-<br/>
+## What I'm working on
 
-<a href="https://github.com/arjundi230014"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
+### [Attendance dashboard](https://github.com/ArjunDI230014/attendance-php)
 
-<br/><br/>
+Upload an attendance workbook and get leave, absence and late-arrival trends, with a profile for each staff member. Admins, editors and viewers each get their own level of access. It runs on plain PHP and JavaScript, with no packages to install.
 
-<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/0_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="0 followers" />
+`PHP` `JavaScript` `Apache`
 
-</div>
+### [Customer satisfaction analytics](https://github.com/ArjunDI230014/smt_analysis)
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjundi230014&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+Daily, weekly and monthly CSAT and DSAT reports, built from survey workbooks of up to 128 MB. It removes duplicate responses, rejects conflicting ones, and shows agents the reasons and comments behind their scores.
 
-## ⚡ whoami
+It began as [a small prototype in plain PHP](https://github.com/ArjunDI230014/CSAT_SMT). I then built the full version on CodeIgniter.
 
-```typescript
-const arjundi230014: Developer = {
-  name:      "Arjun Supramaniam",
-  role:      "Frontend or full-stack engineer",
-  location:  "Building from the open web",
-  currently: "building in public",
-  stack:     ["PHP", "JavaScript", "Blade", "Dart", "CSS", "PowerShell"],
-  mantra:    "Make useful things, then make them delightful 🚀",
-};
-```
+`PHP` `CodeIgniter 4` `MySQL` `JavaScript`
 
-> Bachelor of Information Technology graduate from Universiti Tun Hussein Onn Malaysia (UTHM), 
-> 
-> **Collaborations welcome when they are meaningful 🤝**
+### [Finance Manager](https://github.com/ArjunDI230014/finance_app)
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjundi230014&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+A personal money tracker in ringgit. It handles income and expenses, monthly and category budgets, repeating transactions and receipt photos. Everything is stored on the device, and you can back it up as CSV.
 
-## ⚔️ Tech Arsenal
+`Flutter` `Dart` `SQLite`
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=php%2Cjavascript%2Cdart%2Ccss%2Chtml%2Ccpp&perline=8&theme=dark" alt="Tech stack" />
-
-<br/><br/>
-
-**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
-
-<img src="https://img.shields.io/badge/PHP-4F5D95?style=for-the-badge&amp;labelColor=0d1117" alt="PHP" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/Blade-f7523f?style=for-the-badge&amp;labelColor=0d1117" alt="Blade" /> <img src="https://img.shields.io/badge/Dart-00B4AB?style=for-the-badge&amp;labelColor=0d1117" alt="Dart" /> <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/PowerShell-012456?style=for-the-badge&amp;labelColor=0d1117" alt="PowerShell" /> <img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/C%2B%2B-f34b7d?style=for-the-badge&amp;labelColor=0d1117" alt="C++" />
-
-</div>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjundi230014&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 🌌 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**ArjunDI230014**
-
-A featured build from this profile.
-
-`Open source` · `0 stars`
-
-<a href="https://github.com/ArjunDI230014/ArjunDI230014"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**attendance-php**
-
-A featured build from this profile.
-
-`JavaScript` · `0 stars`
-
-<a href="https://github.com/ArjunDI230014/attendance-php"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**finance_app**
-
-A featured build from this profile.
-
-`Dart` · `0 stars`
-
-<a href="https://github.com/ArjunDI230014/finance_app"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**smt_analysis**
-
-A featured build from this profile.
-
-`PHP` · `0 stars`
-
-<a href="https://github.com/ArjunDI230014/smt_analysis"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>More work samples</b> &nbsp;<i>(click to expand)</i></summary>
-
-<br/>
-
-- **CSAT_SMT** — Featured work · <a href="https://github.com/ArjunDI230014/CSAT_SMT"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-- **travelblog** — Featured work · <a href="https://github.com/ArjunDI230014/travelblog"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</details>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjundi230014&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://www.gitskins.com/api/section/stats?username=arjundi230014&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
-
-<br/>
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=arjundi230014&theme=neon&style=aura" width="100%" alt="Contribution activity" />
-
-</div>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjundi230014&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=arjundi230014&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F203779775%3Fu%3Dbb90fa1b5e8725804a95891452ac6e51ddbb53d6%26v%3D4" alt="arjundi230014 heatmap visual" />
+<p>
+  <img src="https://raw.githubusercontent.com/ArjunDI230014/finance_app/main/screenshots/Screenshot%202026-11-01%20163526.png" width="24%" alt="Finance Manager home screen with total balance and weekly spending" />
+  <img src="https://raw.githubusercontent.com/ArjunDI230014/finance_app/main/screenshots/Screenshot%202026-11-01%20163531.png" width="24%" alt="Statistics screen showing spending by category" />
+  <img src="https://raw.githubusercontent.com/ArjunDI230014/finance_app/main/screenshots/Screenshot%202026-11-01%20163542.png" width="24%" alt="Budget screen with monthly and category limits" />
+  <img src="https://raw.githubusercontent.com/ArjunDI230014/finance_app/main/screenshots/Screenshot%202026-11-01%20163552.png" width="24%" alt="Settings screen with dark mode and CSV backup" />
 </p>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjundi230014&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+### [Travel blog](https://github.com/ArjunDI230014/travelblog)
 
-## 🏆 Beyond the Code
+An earlier project: a site for destinations and travel posts, with an admin panel for managing the content.
 
-* 🧠 **Profile signal:** 39 contributions in the last year
-* 🚀 **Builder energy:** 6 public repositories
-* ⭐ **Community signal:** 0 stars across featured work
-* 🗣️ **Open to:** interesting collaborations and useful products
+`Laravel` `Livewire` `Filament`
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjundi230014&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+## Tools I use
 
-<div align="center">
+<img src="assets/languages.svg" width="100%" alt="PHP 54.8%, JavaScript 21.4%, Blade 9.0%, Dart 7.5%, CSS 7.3%" />
 
-## 🤝 Let's Build Something Meaningful
+| | |
+| --- | --- |
+| **Web** | PHP, JavaScript, Laravel, CodeIgniter, HTML, CSS |
+| **Mobile** | Flutter, Dart |
+| **Data** | MySQL, SQLite, a lot of Excel |
+| **Running it** | Apache, Laragon, XAMPP, PowerShell |
 
-I build useful software and enjoy turning ambitious ideas into working products.
+## Say hello
 
-<a href="https://github.com/arjundi230014"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
-
-<br/><br/>
-
-***⭐ From [Arjun Supramaniam](https://github.com/arjundi230014) · built with code, AI & a little chaos 😈***
-
-</div>
+If you're working on something similar, or you've spotted a bug in one of my projects, open an issue on the repo. I'm happy to collaborate.
