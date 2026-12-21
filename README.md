@@ -1,62 +1,86 @@
-<img src="assets/header.svg" width="100%" alt="Arjun Supramaniam: Excel in, dashboards out. An animated spreadsheet turns into a chart." />
+<img src="assets/header.svg" width="100%" alt="Arjun Supramaniam, Full-Stack Developer. Web development, data dashboards, mobile apps, Excel processing, database design and access control." />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BIT-UTHM-0b1220?style=flat-square&labelColor=15803d" alt="Bachelor of IT, UTHM" />
-  <img src="https://img.shields.io/badge/focus-Excel%20%E2%86%92%20dashboards-0b1220?style=flat-square&labelColor=15803d" alt="Focus: Excel to dashboards" />
-  <img src="https://img.shields.io/badge/now%20building-Flutter%20budget%20app-0b1220?style=flat-square&labelColor=15803d" alt="Now building: a Flutter budget app" />
-  <img src="https://komarev.com/ghpvc/?username=ArjunDI230014&style=flat-square&color=15803d&label=profile%20views" alt="Profile views" />
+  <img src="https://img.shields.io/badge/status-open%20to%20opportunities-22c55e?style=for-the-badge&labelColor=0b1220" alt="Open to opportunities" />
+  <img src="https://img.shields.io/badge/role-full--stack%20developer-38bdf8?style=for-the-badge&labelColor=0b1220" alt="Full-stack developer" />
+  <a href="https://www.linkedin.com/in/arjun-supramaniam-self"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1220" alt="LinkedIn" /></a>
+  <a href="mailto:arjun.supramaniam14@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1220" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ArjunDI230014&style=for-the-badge&color=22c55e&label=profile%20views" alt="Profile views" />
 </p>
 
-## 👋 Hi, I'm Arjun
+---
 
-I build web apps that turn messy Excel workbooks into dashboards people can actually use.
+## 📄 Profile
 
-- 🎓 Bachelor of Information Technology, **Universiti Tun Hussein Onn Malaysia (UTHM)**
-- 🧰 Mostly **PHP** and **JavaScript**, from the database to the dark mode toggle
-- 📱 Currently building a budgeting app in **Flutter**
-- 🤝 Happy to collaborate on anything data-heavy
-
-## 🚀 What I'm working on
+Full-stack developer with a **Bachelor of Information Technology from Universiti Tun Hussein Onn Malaysia (UTHM)**. I build **PHP and JavaScript web apps that turn large Excel workbooks into role-based dashboards**, and **offline-first mobile apps in Flutter**. I work across the whole stack: database design, back-end logic, data cleaning and the UI people click on.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/ArjunDI230014/attendance-php">Attendance dashboard</a></h3>
-      <p>Upload an attendance workbook and get leave, absence and late-arrival trends, with a profile for each staff member. Admins, editors and viewers each get their own level of access. Plain PHP and JavaScript, nothing to install.</p>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache" />
+    <td align="center" width="25%"><h2>4</h2><sub>shipped projects</sub></td>
+    <td align="center" width="25%"><h2>128 MB</h2><sub>largest workbook processed</sub></td>
+    <td align="center" width="25%"><h2>3</h2><sub>user roles with separate access</sub></td>
+    <td align="center" width="25%"><h2>2</h2><sub>platforms: web and mobile</sub></td>
+  </tr>
+</table>
+
+## 🧩 Core competencies
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>🌐 Web development</b><br />
+      <sub>PHP, Laravel, CodeIgniter 4, Livewire, Filament, JavaScript, HTML, CSS, Apache</sub>
     </td>
-    <td width="50%" valign="top">
-      <h3>⭐ <a href="https://github.com/ArjunDI230014/smt_analysis">Customer satisfaction analytics</a></h3>
-      <p>Daily, weekly and monthly CSAT and DSAT reports from survey workbooks of up to <b>128 MB</b>. It removes duplicate responses, rejects conflicting ones, and shows agents the reasons and comments behind their scores.</p>
-      <p><sub>Started as <a href="https://github.com/ArjunDI230014/CSAT_SMT">a small prototype in plain PHP</a>, then rebuilt on CodeIgniter.</sub></p>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/CodeIgniter%204-EF4223?style=flat-square&logo=codeigniter&logoColor=white" alt="CodeIgniter 4" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+    <td width="33%" valign="top">
+      <b>📊 Data and reporting</b><br />
+      <sub>Excel import and cleaning, de-duplication, KPI dashboards, daily, weekly and monthly reports</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>📱 Mobile apps</b><br />
+      <sub>Flutter, Dart, local SQLite storage, CSV backup, light and dark themes</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/ArjunDI230014/finance_app">Finance Manager</a></h3>
-      <p>A personal money tracker in ringgit: income and expenses, monthly and category budgets, repeating transactions and receipt photos. Everything stays on the device, with CSV backup.</p>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+    <td width="33%" valign="top">
+      <b>🗄️ Databases</b><br />
+      <sub>MySQL, SQLite, schema design for imported data</sub>
     </td>
-    <td width="50%" valign="top">
-      <h3>✈️ <a href="https://github.com/ArjunDI230014/travelblog">Travel blog</a></h3>
-      <p>An earlier project: a site for destinations and travel posts, with an admin panel for managing the content.</p>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-      <img src="https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white" alt="Livewire" />
-      <img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square&logoColor=black" alt="Filament" />
+    <td width="33%" valign="top">
+      <b>🔐 Access control</b><br />
+      <sub>Role-based permissions (admin, editor, viewer), admin panels</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>🛠️ Tooling</b><br />
+      <sub>Git, Laragon, XAMPP, PowerShell</sub>
     </td>
   </tr>
 </table>
 
+## 💼 Projects
+
+### ⭐ [Customer Satisfaction Analytics](https://github.com/ArjunDI230014/smt_analysis)
+`PHP` `CodeIgniter 4` `MySQL` `JavaScript`
+
+- Built **daily, weekly and monthly CSAT and DSAT reporting** from customer survey workbooks of **up to 128 MB**.
+- Wrote data-quality rules that **remove duplicate responses and reject conflicting ones** before they reach a report.
+- Gave agents a **drill-down into the reasons and comments** behind each of their scores.
+- Grew it from [a plain-PHP prototype](https://github.com/ArjunDI230014/CSAT_SMT) into a structured CodeIgniter 4 application.
+
+### 📊 [Attendance Dashboard](https://github.com/ArjunDI230014/attendance-php)
+`PHP` `JavaScript` `Apache`
+
+- Turns an uploaded attendance workbook into **leave, absence and late-arrival trends**, with a **profile page for every staff member**.
+- **Role-based access** for admins, editors and viewers.
+- **Zero dependencies**: plain PHP and JavaScript, so it deploys on any Apache host with nothing to install.
+
+### 💰 [Finance Manager](https://github.com/ArjunDI230014/finance_app)
+`Flutter` `Dart` `SQLite`
+
+- Personal money tracker in ringgit: **income and expenses, monthly and category budgets, repeating transactions and receipt photos**.
+- **Offline-first**: all data stays on the device in SQLite, with **CSV backup**.
+
 <details>
-<summary><b>📱 Finance Manager screenshots</b></summary>
+<summary><b>📱 See the screenshots</b></summary>
 <br />
 <p align="center">
   <img src="https://raw.githubusercontent.com/ArjunDI230014/finance_app/main/screenshots/Screenshot%202026-11-01%20163526.png" width="24%" alt="Finance Manager home screen with total balance and weekly spending" />
@@ -66,21 +90,54 @@ I build web apps that turn messy Excel workbooks into dashboards people can actu
 </p>
 </details>
 
-## 🛠️ Tools I use
+### ✈️ [Travel Blog](https://github.com/ArjunDI230014/travelblog)
+`Laravel` `Livewire` `Filament`
 
-| | |
-| --- | --- |
-| **Web** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) |
-| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) |
-| **Data** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Excel](https://img.shields.io/badge/a%20lot%20of%20Excel-217346?style=for-the-badge) |
-| **Running it** | ![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white) ![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge) ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge) |
+- Content site for destinations and travel posts, with a **Filament admin panel** for managing everything without touching code.
 
-### Languages across my repos
+## 🎓 Education
 
-<img src="assets/languages.svg" width="100%" alt="PHP 54.8%, JavaScript 21.4%, Blade 9.0%, Dart 7.5%, CSS 7.3%" />
+**Bachelor of Information Technology**<br />
+Universiti Tun Hussein Onn Malaysia (UTHM)
 
-## 💬 Say hello
+## 🛠️ Tech stack
 
-Working on something similar, or spotted a bug in one of my projects? **Open an issue on the repo** and let's talk. I'm always happy to collaborate.
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
+  <img src="https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel" />
+</p>
+
+<img src="assets/languages.svg" width="100%" alt="Languages across my repositories: PHP 54.8%, JavaScript 21.4%, Blade 9.0%, Dart 7.5%, CSS 7.3%" />
+
+## 🐍 Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArjunDI230014/ArjunDI230014/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArjunDI230014/ArjunDI230014/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/ArjunDI230014/ArjunDI230014/output/snake-dark.svg" width="100%" alt="A snake moving across my GitHub contribution graph, eating each day's contributions" />
+</picture>
+
+## 🤝 Let's work together
+
+I'm **open to full-stack, web and mobile developer roles**. If you're hiring, or want a dashboard built from your spreadsheets, I'd love to hear from you.
+
+<p>
+  <a href="https://www.linkedin.com/in/arjun-supramaniam-self"><img src="https://img.shields.io/badge/LinkedIn-arjun--supramaniam--self-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: arjun-supramaniam-self" /></a>
+  <a href="mailto:arjun.supramaniam14@gmail.com"><img src="https://img.shields.io/badge/Email-arjun.supramaniam14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: arjun.supramaniam14@gmail.com" /></a>
+</p>
+
+📧 **arjun.supramaniam14@gmail.com** · 💼 [linkedin.com/in/arjun-supramaniam-self](https://www.linkedin.com/in/arjun-supramaniam-self)
 
 <p align="center"><sub>Excel in, dashboards out. 📈</sub></p>
